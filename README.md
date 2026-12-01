@@ -209,5 +209,13 @@ The CLI creates a context with `signal.NotifyContext` for `os.Interrupt` (Ctrl+C
 - [x] Cancel requests on Ctrl+C or SIGTERM.
 - [x] Race-detector validation passed using MSYS2 UCRT64 GCC with CGO enabled.
 
+## ScreenShots
+
+<img width="1600" height="847" alt="image" src="https://github.com/user-attachments/assets/43aef402-c520-4265-947f-6188b7de802e" />
+
+
+<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/25f8b229-31b2-4246-bff6-7ff0127192f5" />
+
+
 
 
